@@ -1,0 +1,19 @@
+Update the landing page footer by adding two legal links in @templates/base.html:
+
+1. "Terms & Conditions"
+2. "Privacy Policy"
+
+Requirements:
+- Add both links in the footer section aligned neatly with the existing footer content.
+- The design should match the current landing page styling, typography, spacing, and color theme.
+- Links should have proper hover effects and be responsive on mobile/tablet/desktop.
+- Use semantic HTML and accessible link labels.
+- Create separate routes/pages for:
+  - /terms-and-conditions
+  - /privacy-policy
+- Donot add anything or Create these files yet
+
+Also:
+- Do not break existing footer layout.
+- Maintain pixel-perfect spacing consistency.
+- Add comments only where necessary.
