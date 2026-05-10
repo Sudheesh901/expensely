@@ -17,3 +17,55 @@ Also:
 - Do not break existing footer layout.
 - Maintain pixel-perfect spacing consistency.
 - Add comments only where necessary.
+
+
+Create a simple and minimal “Terms & Conditions” page for spendly.
+
+Requirements:
+
+Add a new route in [app.py](http://app.py/)
+
+- Keep the page clean, lightweight, and modern.
+- Match the existing landing page design and styling.
+- Fully responsive for mobile and desktop.
+
+Include only these sections with short and simple content:
+
+1. General Information
+   - Explain that the platform helps users track personal expenses and spending habits.
+
+2. User Responsibility
+   - Users are responsible for the data they enter.
+   - Users should keep account credentials secure.
+
+3. Data & Privacy
+   - Mention that personal financial data is stored securely.
+   - Reference the Privacy Policy page.
+
+4. Service Availability
+   - The platform may occasionally undergo maintenance or updates.
+
+5. Limitation of Liability
+   - The platform provides tracking tools only and does not offer financial advice.
+
+6. Changes to Terms
+   - Terms may be updated in the future.
+
+7. Contact Information
+   - Simple support email placeholder.
+
+Design Requirements:
+- Add page title:
+  “Terms & Conditions”
+- Add small “Last Updated” text.
+- Use readable typography and spacing.
+- Keep content width optimized for reading.
+- Minimal professional UI with subtle section separation.
+
+Technical Requirements:
+- Create route/page:
+  /terms-and-conditions
+- SEO-friendly title and meta description.
+- Use semantic HTML structure.
+- Maintain consistency with existing components/styles.
+- Keep the implementation simple and production-ready.

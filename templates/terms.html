@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+
+{% block title %}Terms &amp; Conditions — Spendly{% endblock %}
+
+{% block head %}
+<meta name="description" content="Read Spendly's Terms and Conditions to understand your rights and responsibilities when using our expense tracking platform.">
+{% endblock %}
+
+{% block content %}
+
+<section class="legal-section">
+    <div class="legal-container">
+
+        <header class="legal-header">
+            <h1 class="legal-title">Terms &amp; Conditions</h1>
+            <p class="legal-updated">Last updated: May 2025</p>
+        </header>
+
+        <div class="legal-body">
+
+            <article class="legal-block">
+                <h2>1. General Information</h2>
+                <p>Spendly is a personal finance tool that helps you track expenses and understand your spending habits. By using Spendly, you agree to these terms.</p>
+            </article>
+
+            <article class="legal-block">
+                <h2>2. User Responsibility</h2>
+                <p>You are solely responsible for the accuracy of the data you enter. Keep your account credentials secure and do not share them with others. Notify us immediately if you suspect unauthorised access.</p>
+            </article>
+
+            <article class="legal-block">
+                <h2>3. Data &amp; Privacy</h2>
+                <p>Your financial data is stored securely and is never sold to third parties. For full details on how we handle your information, please review our <a href="{{ url_for('privacy') }}">Privacy Policy</a>.</p>
+            </article>
+
+            <article class="legal-block">
+                <h2>4. Service Availability</h2>
+                <p>We strive for high availability, but Spendly may occasionally be unavailable due to maintenance, updates, or circumstances beyond our control. We are not liable for any downtime or data inaccessibility.</p>
+            </article>
+
+            <article class="legal-block">
+                <h2>5. Limitation of Liability</h2>
+                <p>Spendly provides expense tracking tools only and does not constitute financial, investment, or legal advice. We are not responsible for any financial decisions made based on data within the platform.</p>
+            </article>
+
+            <article class="legal-block">
+                <h2>6. Changes to Terms</h2>
+                <p>We may update these terms from time to time. Continued use of Spendly after changes are posted constitutes your acceptance of the revised terms.</p>
+            </article>
+
+            <article class="legal-block">
+                <h2>7. Contact</h2>
+                <p>For questions or concerns regarding these terms, reach us at <a href="mailto:support@spendly.app">support@spendly.app</a>.</p>
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}
