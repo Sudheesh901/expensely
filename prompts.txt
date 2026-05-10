@@ -69,3 +69,52 @@ Technical Requirements:
 - Use semantic HTML structure.
 - Maintain consistency with existing components/styles.
 - Keep the implementation simple and production-ready.
+
+Create a simple and minimal “Privacy Policy” page for a personal expense/spending tracking web application.
+
+Requirements:
+Add a new route in [@app.py](http://app.py/)
+
+- Keep the page clean, lightweight, and modern.
+- Match the existing landing page design and styling.
+- Fully responsive for mobile and desktop.
+
+Include only these sections with short and simple content:
+
+1. Information We Collect
+   - Mention basic user information such as email, account details, and expense tracking data entered by users.
+
+2. How We Use Information
+   - Explain that data is used to provide expense tracking, analytics, and improve user experience.
+
+3. Data Security
+   - Mention that reasonable security measures are used to protect user data.
+
+4. Data Sharing
+   - State that user data is not sold to third parties.
+
+5. Cookies & Analytics
+   - Mention basic usage of cookies or analytics for improving the platform experience.
+
+6. User Control
+   - Users can update or delete their account information.
+
+7. Changes to Privacy Policy
+   - Privacy policy may be updated occasionally.
+
+8. Contact Information
+   - Simple support email placeholder.
+
+Design Requirements:
+- Add page title:
+  “Privacy Policy”
+- Add small “Last Updated” text.
+- Use readable typography and spacing.
+- Keep content width optimized for reading.
+- Minimal professional UI with subtle section separation.
+
+Technical Requirements:
+- SEO-friendly title and meta description.
+- Use semantic HTML structure.
+- Maintain consistency with existing components/styles.
+- Keep the implementation simple and production-ready.
