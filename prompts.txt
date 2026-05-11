@@ -118,3 +118,12 @@ Technical Requirements:
 - Use semantic HTML structure.
 - Maintain consistency with existing components/styles.
 - Keep the implementation simple and production-ready.
+
+c:\Users\DELL\Desktop\exp.png
+
+- Add a modal to @templates/landing.html that opens when the user clicks "watch demo"
+Requirements:
+- clicking "watch demo" opens a modal overlay
+- modal contains an embedded YouTube video (use any placeholder YouTube URL for now I will replace later)
+ - it has to be closed either after clicking close button or anywhere in the side page and shuould not play at background.
+- No page libraries or dependencies - vanilla JS only as currently we are not using JS frameworks in this project

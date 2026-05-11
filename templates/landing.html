@@ -5,59 +5,122 @@
 {% block content %}
 
 <section class="hero">
-    <div class="hero-inner">
-        <div class="hero-badge">Personal Finance Tracker</div>
+    <div class="hero-top">
         <h1 class="hero-title">
-            Know where your<br>
-            <em>money goes</em>
+            Your <em>finances.</em><br>
+            Clearly <em>structured.</em>
         </h1>
-        <p class="hero-subtitle">
-            Log expenses, understand your spending patterns,
-            and take control of your financial life —
-            one transaction at a time.
-        </p>
-        <div class="hero-actions">
-            <a href="{{ url_for('register') }}" class="btn-primary">Start tracking free</a>
-            <a href="{{ url_for('login') }}" class="btn-ghost">Sign in</a>
+        <div class="hero-tagline">
+            <p class="hero-subtitle">A personal finance tracker built around clarity and structure.</p>
+            <div class="hero-cta-row">
+                <a href="{{ url_for('register') }}" class="btn-hero-start">Start &rarr;</a>
+                <a href="#" class="btn-hero-demo">&#9654; Watch demo</a>
+            </div>
         </div>
     </div>
-    <div class="hero-visual">
-        <div class="mock-card">
-            <div class="mock-card-header">
-                <span class="mock-label">March 2026</span>
-                <span class="mock-total">₹12,450</span>
+
+    <div class="hero-panels">
+
+        <!-- Amber panel: spending chart + fixed charges -->
+        <div class="hero-panel hero-panel--amber">
+            <div class="hpa-chart-col">
+                <div class="hpa-head">
+                    <span class="hpa-label">Spending dynamic</span>
+                    <span class="hpa-chip">Month ▾</span>
+                </div>
+                <div class="hpa-chart-wrap">
+                    <div class="hpa-y">
+                        <span>4k</span><span>3k</span><span>2k</span><span>1k</span><span>0</span>
+                    </div>
+                    <svg class="hpa-chart" viewBox="0 0 220 90" preserveAspectRatio="none">
+                        <polyline
+                            points="0,82 48,62 88,72 124,48 158,56 192,24 220,34"
+                            fill="none" stroke="#ccd83c" stroke-width="2.5"
+                            stroke-linejoin="round" stroke-linecap="round"/>
+                        <circle cx="192" cy="24" r="5" fill="#ccd83c"/>
+                    </svg>
+                </div>
+                <div class="hpa-x">
+                    <span>week 1</span><span>week 2</span><span>week 3</span><span>week 4</span>
+                </div>
+                <div class="hpa-salary">
+                    <div>
+                        <div class="hpa-salary-label">Salary</div>
+                        <div class="hpa-salary-amt">₹48,000</div>
+                    </div>
+                    <div class="hpa-ring">
+                        <svg viewBox="0 0 48 48">
+                            <circle cx="24" cy="24" r="18" fill="none"
+                                    stroke="rgba(0,0,0,0.2)" stroke-width="7"/>
+                            <circle cx="24" cy="24" r="18" fill="none"
+                                    stroke="#9b87d6" stroke-width="7"
+                                    stroke-dasharray="84.8 28.3" stroke-linecap="round"
+                                    transform="rotate(-90 24 24)"/>
+                        </svg>
+                        <span>75%</span>
+                    </div>
+                </div>
             </div>
-            <div class="mock-bars">
-                <div class="mock-bar-row">
-                    <span class="mock-cat">Bills</span>
-                    <div class="mock-bar-track">
-                        <div class="mock-bar" style="width: 72%"></div>
-                    </div>
-                    <span class="mock-amt">₹4,500</span>
+            <div class="hpa-charges-col">
+                <div class="hpa-charges-head">Fixed monthly charges</div>
+                <div class="hpa-charge">
+                    <span class="hpa-charge-dot" style="background:#7b5ea7">F</span>
+                    <span class="hpa-charge-name">Figma</span>
+                    <span class="hpa-charge-price">₹1,000</span>
                 </div>
-                <div class="mock-bar-row">
-                    <span class="mock-cat">Food</span>
-                    <div class="mock-bar-track">
-                        <div class="mock-bar mock-bar-2" style="width: 52%"></div>
-                    </div>
-                    <span class="mock-amt">₹3,200</span>
+                <div class="hpa-charge">
+                    <span class="hpa-charge-dot" style="background:#e50914">N</span>
+                    <span class="hpa-charge-name">Netflix</span>
+                    <span class="hpa-charge-price">₹249</span>
                 </div>
-                <div class="mock-bar-row">
-                    <span class="mock-cat">Health</span>
-                    <div class="mock-bar-track">
-                        <div class="mock-bar mock-bar-3" style="width: 33%"></div>
-                    </div>
-                    <span class="mock-amt">₹2,050</span>
+                <div class="hpa-charge">
+                    <span class="hpa-charge-dot" style="background:#1db954">S</span>
+                    <span class="hpa-charge-name">Spotify</span>
+                    <span class="hpa-charge-price">₹41</span>
                 </div>
-                <div class="mock-bar-row">
-                    <span class="mock-cat">Transport</span>
-                    <div class="mock-bar-track">
-                        <div class="mock-bar mock-bar-4" style="width: 28%"></div>
+                <button class="hpa-set-btn">Set fixed expenses</button>
+            </div>
+        </div>
+
+        <!-- Purple panel: phone income view -->
+        <div class="hero-panel hero-panel--purple">
+            <div class="hpp-phone">
+                <div class="hpp-status">
+                    <span>9:41</span>
+                    <span class="hpp-signal">▲ ▪▪</span>
+                </div>
+                <div class="hpp-tabs">
+                    <span class="hpp-tab hpp-tab--on">Income</span>
+                    <span class="hpp-tab">Expenses</span>
+                </div>
+                <div class="hpp-summary">
+                    <div>
+                        <div class="hpp-summary-label">Total income</div>
+                        <div class="hpp-summary-amt">₹64,200.00</div>
                     </div>
-                    <span class="mock-amt">₹1,800</span>
+                    <span class="hpa-chip">Month ▾</span>
+                </div>
+                <div class="hpp-bars">
+                    <div class="hpp-bar-col">
+                        <div class="hpp-bar" style="height:42%"></div>
+                        <span>week 1</span>
+                    </div>
+                    <div class="hpp-bar-col">
+                        <div class="hpp-bar" style="height:66%"></div>
+                        <span>week 2</span>
+                    </div>
+                    <div class="hpp-bar-col">
+                        <div class="hpp-bar hpp-bar--hi" style="height:90%"></div>
+                        <span>week 3</span>
+                    </div>
+                    <div class="hpp-bar-col">
+                        <div class="hpp-bar" style="height:74%"></div>
+                        <span>week 4</span>
+                    </div>
                 </div>
             </div>
         </div>
+
     </div>
 </section>
 
@@ -89,4 +152,58 @@
     </div>
 </section>
 
+<!-- Demo modal -->
+<div class="demo-overlay" id="demoModal" role="dialog" aria-modal="true" aria-label="Watch Spendly demo">
+    <div class="demo-modal">
+        <button class="demo-close" id="demoClose" aria-label="Close demo">&times;</button>
+        <div class="demo-video-wrap">
+            <iframe id="demoFrame"
+                    src=""
+                    data-src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1"
+                    title="Spendly demo video"
+                    frameborder="0"
+                    allow="autoplay; encrypted-media; fullscreen"
+                    allowfullscreen></iframe>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+<script>
+(function () {
+    var overlay  = document.getElementById('demoModal');
+    var frame    = document.getElementById('demoFrame');
+    var closeBtn = document.getElementById('demoClose');
+    var trigger  = document.querySelector('.btn-hero-demo');
+
+    function openModal() {
+        frame.src = frame.dataset.src;
+        overlay.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+        frame.src = '';                          /* stops video immediately */
+        overlay.classList.remove('is-open');
+        document.body.style.overflow = '';
+    }
+
+    trigger.addEventListener('click', function (e) {
+        e.preventDefault();
+        openModal();
+    });
+
+    closeBtn.addEventListener('click', closeModal);
+
+    overlay.addEventListener('click', function (e) {
+        if (e.target === overlay) closeModal();
+    });
+
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeModal();
+    });
+}());
+</script>
 {% endblock %}
